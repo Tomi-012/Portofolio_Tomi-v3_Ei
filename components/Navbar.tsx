@@ -174,6 +174,15 @@ const Navbar: React.FC = () => {
   const [currentIconIndex, setCurrentIconIndex] = useState(0);
   
   const navRef = useRef<HTMLElement>(null);
+  
+  // Audio ref untuk efek suara Raiden Shogun
+  const audioRef = useRef<HTMLAudioElement | null>(null);
+  
+  // Inisialisasi audio
+  useEffect(() => {
+    audioRef.current = new Audio('/raiden-shogun-ulti.mp3');
+    audioRef.current.volume = 0.5; // Volume 50%
+  }, []);
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 20);
@@ -214,6 +223,14 @@ const Navbar: React.FC = () => {
   const handleClick = (e: React.MouseEvent<HTMLElement>, href: string, index: number, isRoute: boolean = false) => {
     e.preventDefault();
     setIsOpen(false);
+    
+    // Play Raiden Shogun sound effect
+    if (audioRef.current) {
+      audioRef.current.currentTime = 0; // Reset ke awal jika sedang diputar
+      audioRef.current.play().catch(() => {
+        // Ignore autoplay errors (browser policy)
+      });
+    }
     
     const targetRect = e.currentTarget.getBoundingClientRect();
     const navRect = navRef.current?.getBoundingClientRect();
