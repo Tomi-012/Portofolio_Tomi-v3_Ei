@@ -227,7 +227,7 @@ const Projects: React.FC = () => {
     },
     {
       id: 3,
-      title: "Website Portofolio V3",
+      title: "Website Portofolio V3 Raiden",
       description: getDescription(
         "Versi terbaru dari website portofolio pribadi saya dengan desain modern dan pengalaman pengguna yang lebih baik.",
         "Latest version of my personal portfolio website with modern design and enhanced user experience.",
@@ -242,6 +242,21 @@ const Projects: React.FC = () => {
     },
     {
       id: 4,
+      title: "Website Portofolio V3 Yae",
+      description: getDescription(
+        "Versi terbaru dari website portofolio pribadi saya dengan desain modern dan pengalaman pengguna yang lebih baik.",
+        "Latest version of my personal portfolio website with modern design and enhanced user experience.",
+        "モダンなデザインと向上したユーザー体験を備えた、私の個人ポートフォリオウェブサイトの最新バージョンです。"
+      ),
+      tech: ["React", "Vite", "Tailwind CSS", "TypeScript"],
+      link: "https://portofolio-tomi-v3-yae.vercel.app/",
+      github: "https://github.com/Tomi-012",
+      image: "/img/portofolio-thema-yae.png",
+      year: "2025",
+      isTeam: false
+    },
+    {
+      id: 5,
       title: "Website List Joki",
       description: getDescription(
         "Website ini dibuat untuk menawarkan layanan perawatan akun game: login harian, leveling, dan event mingguan. Aman, cepat, dan terpercaya.",
