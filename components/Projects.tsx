@@ -271,7 +271,7 @@ const Projects: React.FC = () => {
       isTeam: false
     },
     {
-      id: 5,
+      id: 6,
       title: "Website Shiraori Joki V2",
       description: getDescription(
         "Versi kedua dari website Shiraori Joki dengan desain dan fitur yang ditingkatkan untuk layanan akun game.",
@@ -286,7 +286,7 @@ const Projects: React.FC = () => {
       isTeam: true
     },
     {
-      id: 6,
+      id: 7,
       title: "Project PKM",
       description: getDescription(
         "Website project PKM (Program Kreativitas Mahasiswa) yang menampilkan kreativitas dan inovasi mahasiswa.",
@@ -301,7 +301,7 @@ const Projects: React.FC = () => {
       isTeam: true
     },
     {
-      id: 7,
+      id: 8,
       title: "Dashboard E-Commerce",
       description: getDescription(
         "Dashboard e-commerce untuk mengelola produk segar dengan fitur lengkap untuk inventaris, penjualan, dan pelaporan.",
@@ -316,7 +316,7 @@ const Projects: React.FC = () => {
       isTeam: false
     },
     {
-      id: 8,
+      id: 9,
       title: "Lumichan AI",
       description: getDescription(
         "Aplikasi chatbot bertenaga AI dengan kemampuan percakapan cerdas dan antarmuka pengguna modern.",
@@ -331,7 +331,7 @@ const Projects: React.FC = () => {
       isTeam: false
     },
     {
-      id: 9,
+      id: 10,
       title: "Perpustakaan Digital",
       description: getDescription(
         "Sistem manajemen perpustakaan digital untuk mengorganisir dan mengelola koleksi buku dengan antarmuka modern.",
@@ -346,7 +346,7 @@ const Projects: React.FC = () => {
       isTeam: false
     },
     {
-      id: 10,
+      id: 11,
       title: "Aplikasi Absensi Siswa",
       description: getDescription(
         "Aplikasi absensi siswa berbasis web untuk memudahkan pencatatan kehadiran siswa secara digital dengan fitur lengkap dan antarmuka modern.",
@@ -361,7 +361,7 @@ const Projects: React.FC = () => {
       isTeam: true
     },
     {
-      id: 11,
+      id: 12,
       title: "Aplikasi CBT Siswa",
       description: getDescription(
         "Aplikasi Computer Based Test (CBT) siswa berbasis web untuk melaksanakan ujian secara online dengan fitur manajemen soal dan penilaian otomatis.",
@@ -376,7 +376,7 @@ const Projects: React.FC = () => {
       isTeam: true
     },
     {
-      id: 97,
+      id: 13,
       title: "MangaBurn",
       description: getDescription(
         "Platform baca manga & komik modern dengan fitur lengkap untuk manajemen komik, bookmark, history baca, dan sistem rating.",
@@ -391,7 +391,7 @@ const Projects: React.FC = () => {
       isTeam: false
     },
     {
-      id: 98,
+      id: 14,
       title: "AnimeBurn",
       description: getDescription(
         "Platform streaming anime dengan fitur lengkap seperti bookmark, riwayat tontonan, dan download mode.",
@@ -406,7 +406,7 @@ const Projects: React.FC = () => {
       isTeam: false
     },
     {
-      id: 12,
+      id: 15,
       title: "Traffic RNN",
       description: getDescription(
         "Aplikasi prediksi lalu lintas menggunakan Recurrent Neural Network (RNN) untuk analisis lalu lintas cerdas.",
@@ -421,7 +421,7 @@ const Projects: React.FC = () => {
       isTeam: true
     },
     {
-      id: 99,
+      id: 16,
       title: "SPK Calculator",
       description: getDescription(
         "Kalkulator Sistem Pendukung Keputusan multi-metode dengan log perhitungan detail.",
@@ -436,7 +436,7 @@ const Projects: React.FC = () => {
       isTeam: true
     },
     {
-      id: 13,
+      id: 17,
       title: "SawitMart",
       description: getDescription(
         "Aplikasi web yang dikembangkan menggunakan Angular dan Golang dengan SawitDB.",
@@ -451,7 +451,7 @@ const Projects: React.FC = () => {
       isTeam: false
     },
     {
-      id: 14,
+      id: 18,
       title: "Parfume Lux",
       description: getDescription(
         "Website toko online parfum dengan desain elegan dan fitur katalog produk yang lengkap.",
@@ -466,7 +466,7 @@ const Projects: React.FC = () => {
       isTeam: true
     },
     {
-      id: 15,
+      id: 19,
       title: "Website PT.Cipta Hospital",
       description: getDescription(
         "Saya membuat website ini untuk mempromosikan PT. Cipta Hospital, dalam hal layanan, dll. dan ini untuk menyelesaikan project tugas kuliah.",
@@ -481,7 +481,7 @@ const Projects: React.FC = () => {
       isTeam: false
     },
     {
-      id: 16,
+      id: 20,
       title: "Login Register",
       description: getDescription(
         "Implementasi antarmuka Login & Register yang responsif.",
