@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { Menu, X, Terminal, Zap, Globe, Sparkles, Code, Cpu, Command, Hash, Laptop } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useLanguage } from '../contexts/LanguageContext';
-import { useNavigate, useLocation } from 'react-router-dom';
+import { useNavigate, useLocation } from 'react-router';
 
 // --- Raiden Shogun Chibi Component ---
 const RaidenChibi: React.FC<{ isFixing: boolean }> = ({ isFixing }) => {
